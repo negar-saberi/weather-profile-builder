@@ -1,0 +1,8 @@
+{
+  "latitude_deg": 35.0,
+  "temperature_diurnal_range_c": 8.0,
+  "temperature_peak_hour": 15.0,
+  "wind_diurnal_strength": 0.18,
+  "wind_noise_strength": 0.05,
+  "random_seed": 42
+}
